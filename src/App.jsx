@@ -5,7 +5,7 @@ import QuizSetup from './components/QuizSetup';
 import QuizActive from './components/QuizActive';
 import AgentConsole from './components/AgentConsole';
 
-const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || '';
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://127.0.0.1:8000';
 
 export default function App() {
   const [backendStatus, setBackendStatus] = useState(null);
